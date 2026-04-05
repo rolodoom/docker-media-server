@@ -1,0 +1,19 @@
+# Environment variables (may contain secrets or local paths)
+.env
+
+# All container configs (runtime data, DBs, logs, etc.)
+config/
+
+# Optional: ignore backups if local
+backups/
+*.bak
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Docker overrides (if you ever use them)
+docker-compose.override.yml
