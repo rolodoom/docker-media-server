@@ -40,7 +40,7 @@ TV_PATH=/path/to/tv
 DOWNLOADS_PATH=/path/to/downloads
 BACKUPS_PATH=/path/to/backups
 
-PUBLISHED_SERVER_URL=http://localhost:8096
+PUBLISHED_SERVER_URL=http://localhost
 ```
 
 Start:
