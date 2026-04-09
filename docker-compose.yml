@@ -127,6 +127,20 @@ services:
     networks:
       - linuxserver
 
+  homer:
+    image: b4bz/homer
+    container_name: homer
+    restart: unless-stopped
+    volumes:
+      - ./config/homer/assets:/www/assets # Make sure your local config directory exists
+    user: ${PUID}:${PGID} # default
+    environment:
+      - INIT_ASSETS=1 # default, requires the config directory to be writable for the container user (see user option)
+    ports:
+      - '80:8080'
+    networks:
+      - linuxserver
+
 networks:
   linuxserver:
     name: linuxserver
