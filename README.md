@@ -11,6 +11,7 @@ Basic Docker Compose template for a personal media server stack.
 - Bazarr (subtitles)
 - Radarr (movies)
 - Sonarr (TV shows)
+- Lidarr (music)
 - qBittorrent (downloads)
 - Prowlarr (indexers)
 - Jellyfin (media server)
@@ -37,6 +38,7 @@ TZ=America/Bogota
 
 MOVIES_PATH=/path/to/movies
 TV_PATH=/path/to/tv
+MUSIC_PATH=/path/to/music
 DOWNLOADS_PATH=/path/to/downloads
 BACKUPS_PATH=/path/to/backups
 
@@ -54,6 +56,7 @@ docker compose up -d
 - Jellyfin → http://localhost:8096
 - Radarr → http://localhost:7878
 - Sonarr → http://localhost:8989
+- Lidarr → http://localhost:8686
 - Bazarr → http://localhost:6767
 - Prowlarr → http://localhost:9696
 - qBittorrent → http://localhost:8080

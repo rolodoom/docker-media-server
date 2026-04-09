@@ -110,6 +110,21 @@ services:
     networks:
       - linuxserver
 
+  lidarr:
+    image: lscr.io/linuxserver/lidarr:latest
+    container_name: lidarr
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - TZ=${TZ}
+    volumes:
+      - ./config/lidarr:/config
+      - ${MUSIC_PATH}:/music #optional
+      - ${DOWNLOADS_PATH}:/downloads #optional
+    ports:
+      - 8686:8686
+    restart: unless-stopped
+
 networks:
   linuxserver:
     name: linuxserver
