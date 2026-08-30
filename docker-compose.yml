@@ -127,6 +127,23 @@ services:
     networks:
       - linuxserver
 
+  calibre-web:
+    image: lscr.io/linuxserver/calibre-web:nightly
+    container_name: calibre-web
+    environment:
+      - PUID=${PUID}
+      - PGID=${PGID}
+      - TZ=${TZ}
+      - DOCKER_MODS=linuxserver/mods:universal-calibre
+    volumes:
+      - ./config/calibre-web:/config
+        - ${BOOKS_PATH}:/books
+    ports:
+      - 8083:8083
+    restart: unless-stopped
+    networks:
+      - linuxserver
+
   homer:
     image: b4bz/homer
     container_name: homer
